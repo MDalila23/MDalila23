@@ -39,4 +39,4 @@ Automatización de pruebas  con Selenium y Python.
 ## 🌟 Datos Curiosos
 
 - Apasionada por la **naturaleza, la lectura y la música**  
-- Interés en lo **sobrenatural y lo esotérico**, aportando creatividad a la resolución de problemas  
+
