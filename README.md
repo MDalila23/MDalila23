@@ -23,6 +23,11 @@ QA Engineer apasionada por la **calidad del software**, la **automatización de 
 
 ---
 
+Automatización de pruebas  con Selenium y Python.  
+- Código organizado con **Page Object Model**.  
+
+---
+
 ## ⚡ Habilidades Personales
 
 - Comunicación efectiva y liderazgo  
